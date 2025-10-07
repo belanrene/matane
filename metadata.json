@@ -1,0 +1,7 @@
+{
+  "name": "Urban Planning Courtroom Simulator",
+  "description": "An interactive courtroom simulation where a student in urban planning answers questions from a city lawyer, with an AI vocal agent providing expert feedback and responses.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
